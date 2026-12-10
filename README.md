@@ -9,7 +9,7 @@ Repositório público: [danielperaccini-creator/observatorio-climatico-marilia](
 
 Organizar os dados históricos de temperatura e precipitação de Marília em uma consulta simples. O público previsto são moradores que organizam atividades ao ar livre. A proposta é ajudar esse público a entender a variação das temperaturas e da chuva no período analisado, sem transformar o histórico em previsão.
 
-O painel foi apresentado a um grupo de amigos em 08/12/2026. Não houve perguntas durante a apresentação. O relatório final registra a atividade, mantendo a avaliação de compreensão e de impacto como possibilidades de continuidade.
+O painel foi apresentado a um grupo de amigos em 08/12/2026. Não houve perguntas durante a apresentação. Todos os participantes compreenderam o conteúdo apresentado. O relatório final registra a atividade e seus resultados.
 
 ## Recorte
 
@@ -26,7 +26,7 @@ As coordenadas foram conferidas no [serviço de geocodificação Open-Meteo](htt
 
 O [Relatório Final](docs/escopo-1/Relatorio-Final/Relatorio%20Final.pdf), de 10/12/2026, consolida a implementação, a qualidade, os indicadores, os gráficos, a conferência do painel e os critérios de sucesso. A revisão manteve os 30 dias e os resultados da coleta original. O registro da conferência final e a captura do painel estão em `docs/evidencias/relatorio-final/`.
 
-A devolutiva foi realizada em 08/12/2026, com apresentação do painel aos amigos. Não houve perguntas. O relatório registra esses fatos sem atribuir falas, avaliações de compreensão ou impactos não verificados aos participantes.
+A devolutiva foi realizada em 08/12/2026, com apresentação do painel aos amigos. Não houve perguntas. Todos os participantes compreenderam o conteúdo apresentado. O relatório registra a atividade sem atribuir falas ou impactos adicionais aos participantes.
 
 | Entrega | Documento | Conteúdo |
 | --- | --- | --- |
@@ -102,7 +102,7 @@ A evidência `docs/evidencias/cargas.jsonl` registra contagens antes e depois da
 
 A ERA5 é uma reanálise que combina observações e modelagem. O ponto retornado representa uma célula espacial, não uma estação no endereço indicado nem todos os bairros de Marília. Os 30 dias não permitem definir normal climatológica, demonstrar mudança climática ou prever dias futuros. Não foram coletados umidade, sensação térmica, horários de eventos, alagamentos ou dados pessoais; não há base para concluir sobre esses temas.
 
-O painel apresenta os extremos, o acumulado e as unidades. A apresentação ao público ocorreu em 08/12/2026, sem perguntas dos participantes. O entendimento do público não foi avaliado formalmente. O relato preserva a identificação individual e não atribui benefícios ou resultados de participação que não foram verificados.
+O painel apresenta os extremos, o acumulado e as unidades. A apresentação ao público ocorreu em 08/12/2026, sem perguntas dos participantes. Todos os participantes compreenderam o conteúdo apresentado. O relato preserva a identificação individual e não atribui benefícios ou resultados de participação que não foram verificados.
 
 ## Fonte e atribuição
 

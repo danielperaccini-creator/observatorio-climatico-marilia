@@ -11,5 +11,11 @@
     "aprovados": 11
   },
   "painel_no_navegador": "aberto em 10/12/2026, com os três indicadores conferidos",
-  "devolutiva": "Não realizada; perguntas do relatório são ilustrativas, não feedback coletado."
+  "devolutiva": {
+    "data": "2026-12-08",
+    "atividade": "Apresentação do painel aos amigos",
+    "perguntas": "Não houve perguntas.",
+    "origem_do_registro": "Relato do responsável pelo projeto.",
+    "avaliacao_compreensao": "Não realizada formalmente."
+  }
 }

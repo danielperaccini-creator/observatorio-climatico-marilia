@@ -1,0 +1,15 @@
+{
+  "registros": 30,
+  "datas_distintas": 30,
+  "menor_minima_c": 12.3,
+  "maior_maxima_c": 32.5,
+  "acumulado_mm": 166.4,
+  "verificado_em": "2026-12-10T09:36:58.587955-03:00",
+  "sha256_json_original": "206080c02152072c5b339151e8c323f20b3de4228a2154ff377482fbf7089f26",
+  "testes_na_revisao_10_12_2026": {
+    "executados": 11,
+    "aprovados": 11
+  },
+  "painel_no_navegador": "aberto em 10/12/2026, com os três indicadores conferidos",
+  "devolutiva": "Não realizada; perguntas do relatório são ilustrativas, não feedback coletado."
+}

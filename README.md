@@ -24,6 +24,10 @@ As coordenadas foram conferidas no [serviço de geocodificação Open-Meteo](htt
 
 ## Entregas e estágio atual
 
+O [Relatório Final](docs/escopo-1/Relatorio-Final/Relatorio%20Final.pdf), de 10/12/2026, consolida a implementação, a qualidade, os indicadores, os gráficos, a conferência do painel e os critérios de sucesso. A revisão manteve os 30 dias e os resultados da coleta original. O registro da conferência final e a captura do painel estão em `docs/evidencias/relatorio-final/`.
+
+A devolutiva ao público ainda não foi realizada. O relatório registra essa pendência e apresenta perguntas ilustrativas para preparar uma futura apresentação a corredores amadores, sem atribuir falas ou feedback a participantes.
+
 | Entrega | Documento | Conteúdo |
 | --- | --- | --- |
 | AE1 - implementação | `docs/escopo-1/AE2/AE1_Implementacao.pdf` | Relatório de 4 páginas, coleta, tratamento, banco, SQL e evidências. |
